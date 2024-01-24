@@ -2,17 +2,17 @@ Welcome to the DMA2024TeamC wiki!
 
 ### Dictionaries
 
-[https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_PatientsCSV.pdf](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_PatientsCSV.pdf)
+[Patients.CSV](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_PatientsCSV.pdf)
 
-[https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_EncountersCSV.pdf](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_EncountersCSV.pdf)
+[Encounters.CSV](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_EncountersCSV.pdf)
 
-[https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_ProceduresCSV.pdf](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_ProceduresCSV.pdf)
+[Procedures.CSV](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_ProceduresCSV.pdf)
 
-[https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_ObservationsCSV.pdf](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_ObservationsCSV.pdf)
+[Observations.CSV](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_ObservationsCSV.pdf)
 
-[https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_MedicationsCSV.pdf](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_MedicationsCSV.pdf)
+[Medications.CSV](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_MedicationsCSV.pdf)
 
-[https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_ImmunizationsCSV.pdf](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_ImmunizationsCSV.pdf)
+[Immunizations.CSV](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_ImmunizationsCSV.pdf)
 
 ### ETL
 
