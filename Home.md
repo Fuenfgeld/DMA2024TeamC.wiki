@@ -10,4 +10,4 @@ Welcome to the DMA2024TeamC wiki!
 
 
 
-![drawSQL-calico-ma-2024-01-24](https://github.com/Fuenfgeld/DMA2024TeamC/assets/156527354/472554cf-c8f7-45e6-bcd4-5f5c32927985)
+![drawSQL-calico-ma-2024-01-24](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/drawSQL-calico-ma-2024-01-24.png)
