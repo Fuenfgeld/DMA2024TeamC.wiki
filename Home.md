@@ -1,6 +1,10 @@
 Welcome to the DMA2024TeamC wiki!
 
+
+
 ### Dictionaries
+
+Die Filestuktur ist die gleiche für alle Krebsarten.
 
 [Patients.CSV](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_PatientsCSV.pdf)
 
