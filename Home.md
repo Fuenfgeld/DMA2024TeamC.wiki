@@ -3,7 +3,7 @@ Welcome to the DMA2024TeamC wiki!
 
 [https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_PatientsCSV.pdf](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_PatientsCSV.pdf)
 
-[https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_PatientsCSV.doc](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_PatientsCSV.doc)
+[https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_EncountersCSV.pdf](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_EncountersCSV.pdf)
 
 [https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_ProceduresCSV.pdf](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_ProceduresCSV.pdf)
 
