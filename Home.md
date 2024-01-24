@@ -1,7 +1,7 @@
 Welcome to the DMA2024TeamC wiki!
 
 
-
+![Dictionary_Procedures](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_ProceduresCSV.pdf)
 
 
 
