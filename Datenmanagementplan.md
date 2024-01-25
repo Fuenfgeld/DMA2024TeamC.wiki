@@ -6,13 +6,13 @@
 
 ### 3 Datenmanagement
 
-      #### 3.1 Datenerhebung
+       3.1 Datenerhebung
 
-      #### 3.2 Datenspeicherung und Datenzugriff
+       3.2 Datenspeicherung und Datenzugriff
 
-      #### 3.3 Datendokumentation und Metadaten
+       3.3 Datendokumentation und Metadaten
 
-      #### 3.4 Data Sharing
+       3.4 Data Sharing
 
 
 
