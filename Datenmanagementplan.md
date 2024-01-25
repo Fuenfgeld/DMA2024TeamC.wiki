@@ -62,3 +62,9 @@ Datum der Erstellung/Änderung DMP, Version: 25.01.2024, Version 1.0
 
 ## 2 Verantwortlichkeiten
 
+
+
+## 3 Datenmanagement
+
+Wir verweisen explizit auf die Tatsache, dass unsere ursprünglichen Daten aus einem öffentlich zugänglichen Datenset mit rein synthetischen bestehen (https://github.com/synthetichealth/synthea). Für die weitere Beschreibung des Datenmanagements gehen wir allerdings davon aus, dass es sich um erhobene Patientendaten aus deutschen Universitätsklinika handelt, die in den zugehörigen Datenintegrationszentren 
+
