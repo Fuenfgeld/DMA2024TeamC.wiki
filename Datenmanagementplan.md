@@ -50,9 +50,11 @@ Relevante Policies:
 Open-Access-Policy in Bezug auf die Publikation der Daten (https://www.bib.uni-mannheim.de/lehren-undforschen/publizieren-und-open-access/open-access-policy/)
 Research Data Policy der Universität Heidelberg in Bezug auf das Management der Forschungsdaten (https://www.uni-heidelberg.de/de/universitaet/das-profil-der-universitaet-heidelberg/gute-wissenschaftliche-praxis/research-data-policy
 
-Zu beachtende Vorgabe von Dritten: Nicht vorhanden.
+Zu beachtende Vorgabe von Dritten: 
+Nicht vorhanden.
 
-Geplantes Publikationsdatum: 03/2024
+Geplantes Publikationsdatum: 
+03/2024
 
 Geplante Kosten:
 
