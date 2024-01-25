@@ -34,10 +34,10 @@ Projektlaufzeit: 01/2024 - 03/2024
 Forschungsförderer und -programm bzw. Eigenfinanzierung: Für das Projekt besteht keine Förderung. Die Finanzierung erfolgt über eine Eigenfinanzierung der Teilnehmer im Rahmen des Moduls "Datenmanagement & Archivierung" des Studiengangs "Biomedizinische Informatik und Data Science" im Wintersemester 2023/2024.
 
 Studienleiter (Prinicipal Onvestigator:
-Hanitra Szymanowski
-Monica Espitia Garcia
-Gunnar Schmidt
-Maximilian Glienke, ORCID: 0000-0002-6051-4404
+- Hanitra Szymanowski
+- Monica Espitia Garcia
+- Gunnar Schmidt
+- Maximilian Glienke, ORCID: 0000-0002-6051-4404
 
 Zuständige Ethikkomission:
 Ethik-Komission II der Universität Heidelberg
