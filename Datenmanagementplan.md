@@ -35,4 +35,28 @@ Forschungsförderer und -programm bzw. Eigenfinanzierung: Für das Projekt beste
 
 Studienleiter (Prinicipal Onvestigator:
 Hanitra Szymanowski
-Monica 
+Monica Espitia Garcia
+Gunnar Schmidt
+Maximilian Glienke, ORCID: 0000-0002-6051-4404
+
+Zuständige Ethikkomission:
+Ethik-Komission II der Universität Heidelberg
+Medizinische Fakultät Mannheim
+Haus 42 - Ebene 3
+Theodor-Kutzer-Ufer 1-3
+68167 Mannheim
+
+Relevante Policies:
+Open-Access-Policy in Bezug auf die Publikation der Daten (https://www.bib.uni-mannheim.de/lehren-undforschen/publizieren-und-open-access/open-access-policy/)
+Research Data Policy der Universität Heidelberg in Bezug auf das Management der Forschungsdaten (https://www.uni-heidelberg.de/de/universitaet/das-profil-der-universitaet-heidelberg/gute-wissenschaftliche-praxis/research-data-policy
+
+Zu beachtende Vorgabe von Dritten: Nicht vorhanden.
+
+Geplantes Publikationsdatum: 03/2024
+
+Geplante Kosten:
+
+Datum der Erstellung/Änderung DMP, Version: 25.01.2024, Version 1.0
+
+## 2 Verantwortlichkeiten
+
