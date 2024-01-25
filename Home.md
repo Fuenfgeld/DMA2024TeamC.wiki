@@ -25,5 +25,3 @@ Die Filestuktur ist die gleiche für alle Krebsarten.
 ### Sterndiagram
 
 ![drawSQL-calico-ma-2024-01-24](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/drawSQL-calico-ma-2024-01-24.png)
-
-### Datenmanagementplan
