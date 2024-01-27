@@ -80,6 +80,7 @@ Prinzipiell wurden die verwendeten Daten von den Patienten zur Diagnostik und Th
 
 Das oben dargestellte Vorgehen unterliegt dem einheitlichen MIRACUM Datenschutzkonzept, das an allen Standorten des MIRACUM-Konsortiums von den jeweiligen Datenschutzbeauftragten akzeptiert wurde. Insbesondere garantiert das MIRACUM-Datenschutzkonzept eine k-anonyme Auswertung, sodass in keinem Fall eine Re-Identifikation aus Ergebnissen erfolgen kann. In dieser Studie findet kein Record-Linkage über Standorte hinweg statt, die Pseudonyme im lokalen DIZ werden nur lokal zur Zusammenführung der Daten individueller Patienten während der Analyse genutzt. 
 
+
 ### Beschreibung der zu erhebenden Forschungsdaten
 
 ### Verarbeitungsschritte der Rohdaten und Datenanalyse
@@ -99,6 +100,7 @@ Das oben dargestellte Vorgehen unterliegt dem einheitlichen MIRACUM Datenschutzk
 ## 3.4 Data Sharing 
 
 ### Publikation, Verfügbarmachung der Daten
+Die Ergebnisse des Vorhabens sollen in Fachzeitschriften publiziert und diskutiert werden. Hinsichtlich der Autorenschaften werden die Empfehlungen guter wissenschaftlicher Praxis der Deutschen Forschungsgesellschaft (DFG) berücksichtigt.
 
 ### Langzeitarchivierung
 
