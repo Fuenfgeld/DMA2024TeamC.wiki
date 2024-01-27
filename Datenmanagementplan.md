@@ -16,7 +16,7 @@
 
 
 
-## 1 Administrative Daten
+# 1 Administrative Daten
 
 ProjektID: TeamCMAsterBIDS2023
 
@@ -60,11 +60,11 @@ Geplante Kosten:
 
 Datum der Erstellung/Änderung DMP, Version: 25.01.2024, Version 1.0
 
-## 2 Verantwortlichkeiten
+# 2 Verantwortlichkeiten
 
 
 
-## 3 Datenmanagement
+# 3 Datenmanagement
 
 Wir verweisen explizit auf die Tatsache, dass unsere ursprünglichen Daten aus einem öffentlich zugänglichen Datenset mit rein synthetischen bestehen (https://github.com/synthetichealth/synthea). Für die weitere Beschreibung des Datenmanagements gehen wir allerdings davon aus, dass es sich um erhobene Patientendaten aus deutschen Universitätsklinika handelt, die in den zugehörigen Datenintegrationszentren (DIZ) vorliegen und im Rahmen eines multizentrischen, retrospektiven Forschungsprojekts ausgewertet werden.
 
@@ -80,9 +80,25 @@ Prinzipiell wurden die verwendeten Daten von den Patienten zur Diagnostik und Th
 
 Das oben dargestellte Vorgehen unterliegt dem einheitlichen MIRACUM Datenschutzkonzept, das an allen Standorten des MIRACUM-Konsortiums von den jeweiligen Datenschutzbeauftragten akzeptiert wurde. Insbesondere garantiert das MIRACUM-Datenschutzkonzept eine k-anonyme Auswertung, sodass in keinem Fall eine Re-Identifikation aus Ergebnissen erfolgen kann. In dieser Studie findet kein Record-Linkage über Standorte hinweg statt, die Pseudonyme im lokalen DIZ werden nur lokal zur Zusammenführung der Daten individueller Patienten während der Analyse genutzt. 
 
-### 3.2 Datenspeicherung und Datenzugriff
+### Beschreibung der zu erhebenden Forschungsdaten
 
-### 3.3 Datendokumentation und Metadaten
+### Verarbeitungsschritte der Rohdaten und Datenanalyse
 
-### 3.4 Data Sharing 
+### Maßnahmen zur Qualitätssicherung
+
+## 3.2 Datenspeicherung und Datenzugriff
+
+### Datenorganisation inklusive Versionierung
+
+### Datenerhaltung
+
+### Zugriffssicherheit
+
+## 3.3 Datendokumentation und Metadaten
+
+## 3.4 Data Sharing 
+
+### Publikation, Verfügbarmachung der Daten
+
+### Langzeitarchivierung
 
