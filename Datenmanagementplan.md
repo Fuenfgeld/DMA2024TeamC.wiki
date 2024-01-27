@@ -66,10 +66,19 @@ Datum der Erstellung/Änderung DMP, Version: 25.01.2024, Version 1.0
 
 ## 3 Datenmanagement
 
-Wir verweisen explizit auf die Tatsache, dass unsere ursprünglichen Daten aus einem öffentlich zugänglichen Datenset mit rein synthetischen bestehen (https://github.com/synthetichealth/synthea). Für die weitere Beschreibung des Datenmanagements gehen wir allerdings davon aus, dass es sich um erhobene Patientendaten aus deutschen Universitätsklinika handelt, die in den zugehörigen Datenintegrationszentren 
+Wir verweisen explizit auf die Tatsache, dass unsere ursprünglichen Daten aus einem öffentlich zugänglichen Datenset mit rein synthetischen bestehen (https://github.com/synthetichealth/synthea). Für die weitere Beschreibung des Datenmanagements gehen wir allerdings davon aus, dass es sich um erhobene Patientendaten aus deutschen Universitätsklinika handelt, die in den zugehörigen Datenintegrationszentren (DIZ) vorliegen und im Rahmen eines multizentrischen, retrospektiven Forschungsprojekts ausgewertet werden.
+
+In den verwendeten Forschungsdatenrepositorien der beteiligten DIZ liegen liegen die Daten pseudonymisiert vor. Die Pseudonyme werden aus den eindeutigen Master-Patient-Indices (MPI) im jeweiligen KIS durch ein sogenanntes Einweg-Hash Verfahren erzeugt, sodass eventuelle Kollisionen erkannt aber Patienten in keinem Fall re-identifiziert werden können. Die personenbezogenen Daten im KIS der beteiligten Zentren unterliegen deren lokalen Datenschutzmaßnahmen. Die in den Abfragen gewonnen, aggregierten und anonymisierten Daten werden für 10 Jahre gespeichert und anschließend gelöscht.
 
 ### 3.1 Datenerhebung
+Prinzipiell wurden die verwendeten Daten von den Patienten zur Diagnostik und Therapie zur Verfügung gestellt. Die Patienten haben einer wissenschaftlichen Auswertung nicht ausdrücklich zugestimmt. Einer Verwendung dieser Daten kann aus nachfolgenden Gründen dennoch zugestimmt werden.
+* Die nachträgliche Einholung einer Einwilligung wäre aufgrund der Patientenzahl nur mit unverhältnismäßig personellem und finanziellem Aufwand möglich.
+* Das wissenschaftliche Interesse ist aufgrund der volkswirtschaftlichen Bedeutung und der erheblichen individuellen und sozioökonomischen Belastung sehr hoch. Universitätskliniken sind nach §4 (1) Universitätsklinika-Gesetz neben der Krankenversorgung zu Forschung und Lehre als Hoheitsaufgabe verpflichtet. Vergleichbare Passagen finden sich auch in anderen Landesgesetzen, z.B. §5 (1) Gesetz für die hessischen Universitätskliniken.
+* Die genannten wissenschaftlichen Fragestellungen lassen sich mit anderen Methoden nicht beantworten
+* Die in Artikel 16, 18 und 21 der Verordnung (EU) 2016/679 vorgesehenen Rechte der betroffenen Personen gemäß §13 (4) Satz 1 LDSG BW können daher als beschränkt angesehen werden
+* Die Informationen der betroffenen Personen gemäß §13 (4) Satz 2 LDSG BW kann aufgrund des unverhältnismäßigen Aufwandes nicht erfolgen.
 
+Das oben dargestellte Vorgehen unterliegt dem einheitlichen MIRACUM Datenschutzkonzept, das an allen Standorten des MIRACUM-Konsortiums von den jeweiligen Datenschutzbeauftragten akzeptiert wurde. Insbesondere garantiert das MIRACUM-Datenschutzkonzept eine k-anonyme Auswertung, sodass in keinem Fall eine Re-Identifikation aus Ergebnissen erfolgen kann. In dieser Studie findet kein Record-Linkage über Standorte hinweg statt, die Pseudonyme im lokalen DIZ werden nur lokal zur Zusammenführung der Daten individueller Patienten während der Analyse genutzt. 
 
 ### 3.2 Datenspeicherung und Datenzugriff
 
