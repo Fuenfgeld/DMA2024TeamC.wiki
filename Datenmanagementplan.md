@@ -103,4 +103,4 @@ Das oben dargestellte Vorgehen unterliegt dem einheitlichen MIRACUM Datenschutzk
 Die Ergebnisse des Vorhabens sollen in Fachzeitschriften publiziert und diskutiert werden. Hinsichtlich der Autorenschaften werden die Empfehlungen guter wissenschaftlicher Praxis der Deutschen Forschungsgesellschaft (DFG) berücksichtigt.
 
 ### Langzeitarchivierung
-
+Alle Auswertungen im Rahmen des RECUR-Projektes müssen mit dem Ziel der Reproduzierbarkeit von Forschungsergebnissen wiederholt ausgeführt werden können. Da die notwendigen Daten nicht zentral gespeichert werden, muss in den einzelnen DIZ gewährleistet werden, dass temporär für Auswertungen generierte Datensätze eines Zeitpunktes auch mindestens drei Jahre nach Projektlaufzeit identisch bereitgestellt werden können. Die wird entweder durch nochmalige Ausleitung zu einem vergangenen Zeitpunkt oder durch Bereitstellung archivierter Datensätze ermöglicht. Damit ist es möglich, Anpassungen (auch: fehlerhafte Auswertungen) und Erweiterung der Auswertungsalgorithmen durchzuführen oder Follow-Up-Kohorten zu vergleichen. Verantwortlich für die Archivierungen sind die jeweiligen DIZ. 
