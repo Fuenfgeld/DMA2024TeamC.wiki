@@ -20,7 +20,11 @@ Die Filestuktur ist die gleiche für alle Krebsarten.
 
 ### ETL
 
-![ETL](https://github.com/Fuenfgeld/DMA2024TeamC/assets/39849786/bf9fa4ad-10c4-457b-a07b-75f5efc27a14)
+![ETL_data_source](https://github.com/Fuenfgeld/DMA2024TeamC/assets/39849786/bf9fa4ad-10c4-457b-a07b-75f5efc27a14)
+
+
+![ETL_Facts_table](https://github.com/Fuenfgeld/DMA2024TeamC/assets/39849786/766dc716-c816-479b-a9c3-b5d151e7b273)
+
 
 ### Sterndiagram
 
