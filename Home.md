@@ -2,21 +2,7 @@ Welcome to the DMA2024TeamC wiki!
 
 
 
-### Dictionaries
 
-Die Filestuktur ist die gleiche für alle Krebsarten.
-
-[Patients.CSV](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_PatientsCSV.pdf)
-
-[Encounters.CSV](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_EncountersCSV.pdf)
-
-[Procedures.CSV](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_ProceduresCSV.pdf)
-
-[Observations.CSV](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_ObservationsCSV.pdf)
-
-[Medications.CSV](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_MedicationsCSV.pdf)
-
-[Immunizations.CSV](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Dictionary_ImmunizationsCSV.pdf)
 
 ### ETL
 
