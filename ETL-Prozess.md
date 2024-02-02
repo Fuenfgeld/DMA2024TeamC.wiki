@@ -1,0 +1,2 @@
+* Sterndiagramm
+* Erstellung des Datawarehouse
