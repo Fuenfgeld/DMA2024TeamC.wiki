@@ -1,1 +1,33 @@
-> Welcome to the DMA2024TeamC wiki!
+# Projekt CALICO-MA: CAncer LIfe COst Study for Massachusetts 
+| Gruppe DMA2024TeamC
+
+![Screenshot 2024-02-12 at 17 03 49](https://github.com/Fuenfgeld/DMA2024TeamC/assets/39849786/6847bb26-1fb9-495a-8c9d-834da9eed2c4)
+
+**CALICO-MA** ist ein Data Management Projekt zu Studienzwecken im Rahmen des [Berufsbegleitenden Online-Master „Biomedizinische Informatik und Data Science“ der Hochschule Mannheim](https://www.master-bids.hs-mannheim.de/). Es untersucht die Unterschiede bei den Kosten, der geografischen Lage und der Lebensqualität zwischen Brust-, Darm- und Lungenkrebs anhand von synthetischen Patientendaten (Synthea). [Synthea TM](https://synthetichealth.github.io/synthea/)([Walonoski et al. 2017](https://doi.org/10.1093/jamia/ocx079)).
+
+📑 Die Dokumentation des Projektes steht unter [CALICO-MA WIKI](https://github.com/Fuenfgeld/DMA2024TeamC/wiki) zur Verfügung.
+
+Das Projekt entstand über mehrere Entwicklungsschritte: Ein vertiefter Einblick ist dem WIKI-Abschnitt [Projektmanagement](https://github.com/Fuenfgeld/DMA2024TeamC/wiki/Projektmanagment) zu entnehmen.
+
+📊 Die entstandenen Ergebnisse werden unter [Analysen und Ergebnisse](https://github.com/Fuenfgeld/DMA2024TeamC/wiki/Analysen-und-Ergebnisse) dargestellt.
+
+## Überblick der Projektschritte und des Datenflusses
+
+
+
+
+
+
+
+
+## Codeentwicklung
+
+➡️[Code zur Herstellung der Rohdatenbank]
+
+➡️[Code zum ETL-Prozess]
+
+➡️[Code zum EDA-Prozess]
+
+➡️[Code zum Vorhersagemodell-Prädiction]
+
+## Hinweis zur Reproduzierbarkeit
