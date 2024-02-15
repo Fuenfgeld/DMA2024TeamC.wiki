@@ -7,7 +7,7 @@
 
 📚 Die Dokumentation des Projektes steht unter [CALICO-MA WIKI](https://github.com/Fuenfgeld/DMA2024TeamC/wiki) zur Verfügung.
 
-Das Projekt entstand über mehrere Entwicklungsschritte: Ein vertiefter Einblick ist dem WIKI-Abschnitt [Projektmanagement](https://github.com/Fuenfgeld/DMA2024TeamC/wiki/Projektmanagment) zu entnehmen.
+Das Projekt entstand über mehrere Entwicklungsschritte: Ein vertiefter Einblick ist dem WIKI-Abschnitt [Projekt Backlog](https://github.com/users/Fuenfgeld/projects/9/views/1) zu entnehmen.
 
 📊 Die entstandenen Ergebnisse werden unter [Analysen und Ergebnisse](https://github.com/Fuenfgeld/DMA2024TeamC/wiki/6.-Ergebnisse) dargestellt.
 
