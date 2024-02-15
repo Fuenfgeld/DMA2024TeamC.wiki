@@ -9,7 +9,7 @@
 
 Das Projekt entstand über mehrere Entwicklungsschritte: Ein vertiefter Einblick ist dem WIKI-Abschnitt [Projektmanagement](https://github.com/Fuenfgeld/DMA2024TeamC/wiki/Projektmanagment) zu entnehmen.
 
-📊 Die entstandenen Ergebnisse werden unter [Analysen und Ergebnisse](https://github.com/Fuenfgeld/DMA2024TeamC/wiki/Analysen-und-Ergebnisse) dargestellt.
+📊 Die entstandenen Ergebnisse werden unter [Analysen und Ergebnisse](https://github.com/Fuenfgeld/DMA2024TeamC/wiki/6.-Ergebnisse) dargestellt.
 
 ## Überblick der Projektschritte und des Datenflusses
 
