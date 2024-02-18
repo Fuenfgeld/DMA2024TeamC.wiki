@@ -31,3 +31,5 @@ Das Projekt entstand über mehrere Entwicklungsschritte: Ein vertiefter Einblick
 🚀 [Code zum ML ] In progress
 
 ## Hinweis zur Reproduzierbarkeit
+Die Rohdaten können über die Module Breast-Cancer, Lung-Cancer und Colorectal-Cancer von [Synthea TM](https://synthetichealth.github.io/synthea/) bezogen werden. Für die statistische Analyse und das Machine Learning Modell benötigte Daten wurden aggregiert und in unserem Repositorium abgelegt [hier]()
+
