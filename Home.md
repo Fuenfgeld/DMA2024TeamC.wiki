@@ -12,7 +12,7 @@
 
 Das Projekt entstand über mehrere Entwicklungsschritte: Ein vertiefter Einblick ist dem WIKI-Abschnitt [Projekt Backlog](https://github.com/users/Fuenfgeld/projects/9/views/1) zu entnehmen.
 
-📊 Die entstandenen Ergebnisse werden unter [Ergebnisse](https://github.com/Fuenfgeld/DMA2024TeamC/wiki/6.-Ergebnisse dargestellt.
+📊 Die entstandenen Ergebnisse werden unter [Ergebnisse](https://github.com/Fuenfgeld/DMA2024TeamC/wiki/6.Ergebnisse) dargestellt.
 
 ## Überblick der Projektschritte und des Datenflusses
 
