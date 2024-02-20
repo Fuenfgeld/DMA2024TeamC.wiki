@@ -18,6 +18,7 @@ Das Projekt entstand über mehrere Entwicklungsschritte: Ein vertiefter Einblick
 
 
 
+![Projektdiagramm](https://github.com/Fuenfgeld/DMA2024TeamC/blob/main/Documentation/Projektdiagramm_CALICO_MA.png)
 
 
 
