@@ -1,7 +1,8 @@
 # Projekt CALICO-MA: CAncer LIfe COst Study for Massachusetts 
 | Gruppe DMA2024TeamC
 
-![Screenshot 2024-02-18 at 19 15 17](https://github.com/Fuenfgeld/DMA2024TeamC/assets/39849786/46ed7e5a-e481-4a92-ae40-3c50c1ed8d06)
+![Dashboard](https://github.com/Fuenfgeld/DMA2024TeamC/assets/39849786/3fd43642-ffc4-431d-a1eb-cd4c66904734)
+
 [Dashboard der Forschungsergebnisse](https://public.tableau.com/views/CALICO_Massachusetts/Dashboard1?:language=en-GB&:sid=&:display_count=n&:origin=viz_share_link)
 
 
